@@ -1,7 +1,7 @@
 const crypto = require('crypto');
 
 export default function handler(req, res) {
-  const VERIFICATION_TOKEN = 'chromethump2024';
+const VERIFICATION_TOKEN = 'chromethump_ebay_deletion_webhook_2024';
   const ENDPOINT_URL = 'https://chromethump-webhook.vercel.app/api/ebay-deletion';
 
   if (req.method === 'GET') {
